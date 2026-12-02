@@ -322,3 +322,4 @@ cp courses.csv courses_test.csv
 help if
 man if
 help [[
+./insert_data.sh
