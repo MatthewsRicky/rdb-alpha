@@ -734,3 +734,6 @@ insert_data.sh
 ./insert_data.sh
 ./insert_data.sh
 ./insert_data.sh
+list
+\l
+ls --color=auto
