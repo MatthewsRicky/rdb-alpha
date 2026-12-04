@@ -63,7 +63,6 @@ do
   #set to null
   MAJOR_ID=null
   fi
-  echo $MAJOR_ID
   #insert student
   fi
 done
