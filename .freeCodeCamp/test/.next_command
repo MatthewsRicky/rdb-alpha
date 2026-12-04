@@ -738,3 +738,4 @@ list
 \l
 ls --color=auto
 rm students_test.csv
+rm courses_test.csv
