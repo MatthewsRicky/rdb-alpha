@@ -218,3 +218,4 @@ psql --username=freecodecamp dbname=postgres
 ./student_ifo.sh
 ./syudent_info.sh
 ./student_info.sh
+./student_info.sh
